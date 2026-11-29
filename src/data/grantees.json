@@ -56,6 +56,14 @@
 		"tags": ["hardware", "health tech", "biotech"]
 	},
 	{
+		"name": "Atharva",
+		"link": "https://x.com/k7agar",
+		"age": 20,
+		"projectDescription": "building a robot lab at his university",
+		"fundedDate": "July 1, 2025",
+		"tags": ["hardware", "robotics"]
+	},
+	{
 		"name": "Hriday",
 		"link": "https://www.linkedin.com/in/hriday-unadkat/",
 		"age": 21,
