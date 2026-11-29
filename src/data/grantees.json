@@ -1,11 +1,51 @@
 [
-		{
+	{
+		"name": "Luka & Marco",
+		"link": "https://github.com/Luka-io/RadiaX",
+		"age": 17,
+		"projectDescription": "open-source desktop micro-CT scanner for small labs",
+		"fundedDate": "November 24, 2026",
+		"tags": ["hardware"]
+	},
+	{
+		"name": "Jayden",
+		"link": "https://talaria-uav.vercel.app/",
+		"age": 16,
+		"projectDescription": "3D-printed EDF jet drone going for the electric speed record",
+		"fundedDate": "November 19, 2026",
+		"tags": ["aerospace", "hardware"]
+	},
+	{
+		"name": "Animesh",
+		"link": "https://github.com/Animesh-Varma",
+		"age": 17,
+		"projectDescription": "bladeless box-wing VTOL cargo drone",
+		"fundedDate": "November 19, 2026",
+		"tags": ["robotics", "hardware", "aerospace"]
+	},
+	{
+		"name": "Ayat",
+		"link": "https://lavish-canidae-d08.notion.site/Ayat-Esbolat-3b4a4d2c702e80489cc8cec77733d3fa",
+		"age": 15,
+		"projectDescription": "low-cost IMU calibration testbed for fast hardware iteration",
+		"fundedDate": "October 29, 2026",
+		"tags": ["aerospace", "hardware"]
+	},
+	{
 		"name": "Jackson",
 		"link": "https://www.instagram.com/jb.luxurious/",
 		"age": 20,
 		"projectDescription": "singing with computers",
-		"fundedDate": "September 23rd, 2026",
+		"fundedDate": "September 23, 2026",
 		"tags": ["music", "software"]
+	},
+	{
+		"name": "Ritvik",
+		"link": "https://www.cly.one/",
+		"age": 17,
+		"projectDescription": "sub-$1k desktop robot arm anyone can use without code",
+		"fundedDate": "September 2, 2026",
+		"tags": ["robotics", "hardware"]
 	},
 	{
 		"name": "Ayush",
