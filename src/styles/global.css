@@ -74,6 +74,18 @@ body {
     outline: 1px solid var(--ink);
     outline-offset: 2px;
   }
+
+  p,
+  li,
+  td {
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
 }
 
 @layer components {
